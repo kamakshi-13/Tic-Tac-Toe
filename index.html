@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe — Play a little</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="eyebrow">THE CLASSIC GAME</div>
+      <h1>Tic <span>Tac</span> Toe</h1>
+      <p class="subtitle">A little friendly competition.</p>
+    </header>
+
+    <section class="game-card">
+      <div class="scoreboard">
+        <div class="player active" id="x-card">
+          <span class="symbol x">X</span>
+          <span class="player-name">Player X</span>
+        </div>
+        <div class="versus">VS</div>
+        <div class="player" id="o-card">
+          <span class="symbol o">O</span>
+          <span class="player-name" id="o-name">Player O</span>
+        </div>
+      </div>
+
+      <div class="status" id="status" aria-live="polite">Player X's turn</div>
+      <div class="board" id="board" aria-label="Tic tac toe board">
+        <button class="cell" data-index="0" aria-label="Cell 1"></button>
+        <button class="cell" data-index="1" aria-label="Cell 2"></button>
+        <button class="cell" data-index="2" aria-label="Cell 3"></button>
+        <button class="cell" data-index="3" aria-label="Cell 4"></button>
+        <button class="cell" data-index="4" aria-label="Cell 5"></button>
+        <button class="cell" data-index="5" aria-label="Cell 6"></button>
+        <button class="cell" data-index="6" aria-label="Cell 7"></button>
+        <button class="cell" data-index="7" aria-label="Cell 8"></button>
+        <button class="cell" data-index="8" aria-label="Cell 9"></button>
+      </div>
+
+      <div class="actions">
+        <select id="mode" class="mode" aria-label="Game mode"><option value="two">2 players</option><option value="ai">vs Computer</option></select>
+        <button class="reset-btn" id="reset">↻ &nbsp; New game</button>
+      </div>
+    </section>
+    <footer>Made for two players · Take turns and have fun</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
